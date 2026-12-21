@@ -13,8 +13,7 @@ It combines:
 
 ## Pipeline overview
 
-![Cause2Cure causal and explainability pipeline](blackbook_assets/cause2cure_pipeline.png)
-
+![Cause2Cure causal and explainability pipeline](cause2cure_pipeline.png)
 ## Why it is interesting
 
 This project separates three different questions instead of treating them as one:
