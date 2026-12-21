@@ -1,0 +1,43 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local runtime output
+*.log
+*.err
+scratch/
+
+# Local databases and database sidecars (may contain patient records/identifiers)
+*.db
+*.db-*
+cdss.db
+cdss.db-wal
+cdss.db-shm
+
+# Local/sensitive datasets
+data/
+
+# Generated model artifacts and large binary exports
+models/
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
